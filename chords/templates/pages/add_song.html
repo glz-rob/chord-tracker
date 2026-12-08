@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block title %}Add Song{% endblock title %}
+
+{% block body %}
+<header>
+  <h1>Agregar Canción</h1>
+
+  <form method="post">
+    <label for="title">Titulo</label>
+    <input type="text" name="title" id="title">
+
+    <label for="lyrics">Letra</label>
+    <textarea name="lyrics" id="lyrics" class="lyrics-box"></textarea>
+
+    <button type="submit">Agregar</button>
+  </form>
+</header>
+{% endblock body %}

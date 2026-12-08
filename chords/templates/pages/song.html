@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block title %}Titulo de Cancion{% endblock title %}
+
+{% block body %}
+<header>
+  <h1>{{ song.title }}</h1>
+
+    {% if song.lyrics %}
+      <p class="song-lyrics">{{ song.lyrics }}</p>
+    {% else %}
+     <p>No lyrics found.</p>
+    {% endif %}
+</header>
+{% endblock body %}

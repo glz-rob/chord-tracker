@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block title %}Canciones{% endblock title %}
+
+{% block body %}
+<header>
+  <h1>Canciones</h1>
+</header>
+
+<ul class="song-list">
+  {% for song in songs %}
+    <li id="song-{{ song.id }}" class="song-item">
+      <a href="{{ url_for('chords.song', id=song.id) }}" class="song-link">{{ song.title }}</a>
+      <!-- <button class="edit-song">editar</button> -->
+      <button class="delete-song">eliminar</button>
+    </li>
+  {% endfor %}
+</ul>
+{% endblock body %}

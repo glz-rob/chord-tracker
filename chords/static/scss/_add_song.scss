@@ -1,0 +1,21 @@
+#title {
+    height: 1.5rem;
+    width: 100%;
+}
+
+.lyrics-box {
+    font-family: 'Courier New', Courier, monospace;
+    resize: vertical;
+    height: 50vh;
+    width: 100%;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+input, textarea {
+    display: block;
+    margin-bottom: 1rem;
+}
